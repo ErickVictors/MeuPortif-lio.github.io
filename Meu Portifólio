@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Erick Victor - Portfólio</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@picocss/pico@1/css/pico.min.css" />
+    <style>
+      body {
+        background-color: #f9fafb;
+      }
+      nav {
+        margin-bottom: 2rem;
+      }
+      h1, h2, h3 {
+        color: #222;
+      }
+      main.container {
+        padding: 2rem 0;
+      }
+      figure img {
+        border-radius: 1rem;
+        width: 100%;
+        height: auto;
+      }
+      footer {
+        text-align: center;
+        margin-top: 3rem;
+        padding: 2rem 0;
+      }
+    </style>
+  </head>
+  <body>
+    <nav class="container-fluid">
+      <ul>
+        <li><strong>Erick Victor</strong></li>
+      </ul>
+      <ul>
+        <li><a href="#sobre">Sobre</a></li>
+        <li><a href="#habilidades">Habilidades</a></li>
+        <li><a href="#contato" role="button">Contato</a></li>
+      </ul>
+    </nav>
+
+    <main class="container">
+      <div class="grid">
+        <section id="sobre">
+          <hgroup>
+            <h2>Erick Victor Silva de Oliveira</h2>
+            <h3>Gestor de Tráfego e Criador de Estratégias Inteligentes</h3>
+          </hgroup>
+          <p>
+            Sou Gestor de Tráfego especializado em aumentar os resultados de empresas e criar estratégias automatizadas que funcionam como um verdadeiro "2º cérebro". 
+            Acredito no poder da tecnologia e da criatividade trabalhando juntos para gerar crescimento real e sustentável.
+          </p>
+          <figure>
+            <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=1350&q=80" alt="Erick Victor trabalhando com marketing digital" />
+            <figcaption>
+              <a href="https://unsplash.com" target="_blank">Imagem: Unsplash</a>
+            </figcaption>
+          </figure>
+
+          <h3 id="habilidades">Áreas de Atuação</h3>
+          <p>
+            • Tráfego Pago (Meta Ads, Google Ads)<br />
+            • Inteligência Artificial aplicada ao marketing
+          </p>
+
+          <h3>Missão</h3>
+          <p>
+            Meu objetivo é ajudar empresas e empreendedores a alcançarem novos patamares, otimizando cada real investido e transformando dados em decisões inteligentes.
+          </p>
+        </section>
+      </div>
+    </main>
+
+    <section aria-label="Subscribe example" id="contato">
+      <div class="container">
+        <article>
+          <hgroup>
+            <h2>Entre em Contato</h2>
+            <h3>Vamos conversar sobre como posso ajudar seu negócio a crescer</h3>
+          </hgroup>
+          <form class="grid">
+            <input type="text" id="firstname" name="firstname" placeholder="Seu nome" aria-label="Seu nome" required />
+            <input type="email" id="email" name="email" placeholder="Seu e-mail" aria-label="Seu e-mail" required />
+            <button type="submit" onclick="event.preventDefault()">Enviar Mensagem</button>
+          </form>
+        </article>
+      </div>
+    </section>
+
+    <footer class="container">
+      <small>
+        <a href="mailto:victorerick246@gmail.com">victorerick246@gmail.com</a> • 
+        <a href="https://www.linkedin.com" target="_blank">LinkedIn</a>
+      </small>
+    </footer>
+  </body>
+</html>
